@@ -2,7 +2,7 @@
 
 Web-based visual novel engine with Vue 3 and a rewrite-oriented runtime architecture.
 
-![Interface](https://github.com/Duke486/Galgamer_WebPlayer/blob/main/scshot.png?raw=true)
+![Interface](./scshot.png)
 
 ## Current direction
 
@@ -25,4 +25,8 @@ pnpm dev
 # Production
 pnpm build
 ```
+
+## License
+
+[MIT](./LICENSE) © 2024-2026 Duke486
 

@@ -24,6 +24,14 @@ export function createRuntime(scenario) {
     return commands[pointer] || null
   }
 
+  function createRestorePoint(beforeState) {
+    const { history, ...rest } = beforeState
+    return {
+      ...cloneRuntimeState(rest),
+      historyLength: Array.isArray(history) ? history.length : 0,
+    }
+  }
+
   function pushHistory(command, beforeState) {
     if (!command) return
     if (command.type !== 'line' && command.type !== 'choice') return
@@ -36,7 +44,7 @@ export function createRuntime(scenario) {
       text: command.text || '',
       voice: command.voice || '',
       visual: command.visual || '',
-      restorePoint: cloneRuntimeState(beforeState),
+      restorePoint: createRestorePoint(beforeState),
     })
   }
 
@@ -194,7 +202,12 @@ export function createRuntime(scenario) {
   }
 
   function jumpToHistory(restorePoint) {
-    const base = restore(restorePoint)
+    const { historyLength, ...restState } = restorePoint
+    const nextHistory =
+      typeof historyLength === 'number'
+        ? state.history.slice(0, historyLength)
+        : restorePoint.history || []
+    const base = restore({ ...restState, history: nextHistory })
     if (!base.started) {
       state.started = true
     }

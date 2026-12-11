@@ -1,0 +1,313 @@
+{
+    "plot": [
+        {
+            "character": "vid",
+            "say": "",
+            "vision": "M1.mp4",
+            "voice": ""
+        },
+        {
+            "character": "",
+            "say": "新学期的清晨，我照例独自背着书包走出家门。",
+            "vision": "001.png",
+            "voice": ""
+        },
+        {
+            "character": "",
+            "say": "自从家人去外地忙生意之后，我便一个人留在这座熟悉的老城里生活。",
+            "vision": "",
+            "voice": ""
+        },
+        {
+            "character": "老伯",
+            "say": "哟，这不是林澄吗，今天起得挺早啊。",
+            "vision": "",
+            "voice": ""
+        },
+        {
+            "character": "林澄",
+            "say": "早啊，老伯。",
+            "vision": "",
+            "voice": ""
+        },
+        {
+            "character": "老伯",
+            "say": "真巧，刚在院口还遇见小葵了呢，我还顺嘴提了你一句。",
+            "vision": "",
+            "voice": ""
+        },
+        {
+            "character": "林澄",
+            "say": "啊……老伯，我快赶不上早读了，先走一步。",
+            "vision": "",
+            "voice": ""
+        },
+        {
+            "character": "老伯",
+            "say": "好嘞，别急，过马路当心来往车辆。",
+            "vision": "",
+            "voice": ""
+        },
+        {
+            "character": "",
+            "say": "我加快脚步，顺着林荫小道往院子外面走去。",
+            "vision": "",
+            "voice": ""
+        },
+        {
+            "character": "",
+            "say": "前方拐角处那个有些眼熟的背影是……",
+            "vision": "002.png",
+            "voice": ""
+        },
+        {
+            "character": "林澄",
+            "say": "小葵！……",
+            "vision": "",
+            "voice": ""
+        },
+        {
+            "character": "夏小葵",
+            "say": "咦？",
+            "vision": "003.png",
+            "voice": ""
+        },
+        {
+            "character": "",
+            "say": "话一出口，我才意识到自己下意识叫住了她。",
+            "vision": "",
+            "voice": ""
+        },
+        {
+            "character": "",
+            "say": "经历了那次不欢而散之后，她现在大概并不想和我碰面吧。",
+            "vision": "",
+            "voice": ""
+        },
+        {
+            "character": "夏小葵",
+            "say": "……",
+            "vision": "004.png",
+            "voice": ""
+        },
+        {
+            "character": "",
+            "say": "她只停顿了一瞬，便垂下视线快步走开了。",
+            "vision": "",
+            "voice": ""
+        },
+        {
+            "character": "",
+            "say": "一路有些心不在焉，等回过神来时，已经站在了校门外。",
+            "vision": "005.png",
+            "voice": ""
+        },
+        {
+            "character": "",
+            "say": "今天是重新分班的日子，我顶着家里的反对，从普通班转进了美术特长班。",
+            "vision": "",
+            "voice": ""
+        },
+        {
+            "character": "",
+            "say": "在新的教室里，会遇见怎样的同班同学呢……",
+            "vision": "",
+            "voice": ""
+        },
+        {
+            "character": "",
+            "say": "推开教室门，靠窗的邻座已经坐着一位留着深紫长发的女生。",
+            "vision": "006.png",
+            "voice": ""
+        },
+        {
+            "character": "",
+            "say": "被安排在最后一排，大概和我一样是刚转来的吧。",
+            "vision": "",
+            "voice": ""
+        },
+        {
+            "character": "",
+            "say": "刚才在公告栏看过名单，新进班的只有两个人，除了我，另一位似乎叫沈知微。",
+            "vision": "",
+            "voice": ""
+        },
+        {
+            "character": "林澄",
+            "say": "你好，请问你是沈知微同学吗？",
+            "vision": "",
+            "voice": ""
+        },
+        {
+            "character": "沈知微",
+            "say": "……嗯？",
+            "vision": "007.png",
+            "voice": ""
+        },
+        {
+            "character": "林澄",
+            "say": "抱歉打扰了，莫非我认错人了？",
+            "vision": "",
+            "voice": ""
+        },
+        {
+            "character": "沈知微",
+            "say": "为什么会这么问……",
+            "vision": "008.png",
+            "voice": ""
+        },
+        {
+            "character": "",
+            "say": "感觉是个有点难以捉摸的人，以后能顺利相处吗……",
+            "vision": "",
+            "voice": ""
+        },
+        {
+            "character": "",
+            "say": "开学第一天在零碎的事务中飞快过去，窗外不知不觉染上了夕阳的余晖。",
+            "vision": "009.png",
+            "voice": ""
+        },
+        {
+            "character": "周老师",
+            "say": "好了，以上就是本学期秋季校园活动的大致分工。",
+            "vision": "",
+            "voice": ""
+        },
+        {
+            "character": "周老师",
+            "say": "咱们美术班这次负责展板和视觉海报，大家记得多上点心。",
+            "vision": "",
+            "voice": ""
+        },
+        {
+            "character": "周老师",
+            "say": "届时会有校外嘉宾来参观交流，作品质量可不能马虎。",
+            "vision": "",
+            "voice": ""
+        },
+        {
+            "character": "周老师",
+            "say": "今天的班会就到这里，大家收拾东西回家吧。",
+            "vision": "",
+            "voice": ""
+        },
+        {
+            "character": "沈知微",
+            "say": "盯————",
+            "vision": "010.png",
+            "voice": ""
+        },
+        {
+            "character": "林澄",
+            "say": "怎么了，我脸上沾到什么了吗？",
+            "vision": "",
+            "voice": ""
+        },
+        {
+            "character": "沈知微",
+            "say": "我只是在想，你画出来的作品会是什么风格。",
+            "vision": "",
+            "voice": ""
+        },
+        {
+            "character": "林澄",
+            "say": "我的画？怎么突然问起这个？",
+            "vision": "",
+            "voice": ""
+        },
+        {
+            "character": "沈知微",
+            "say": "只是稍微有点好奇，想找机会看看你的素描而已……",
+            "vision": "",
+            "voice": ""
+        },
+        {
+            "character": "",
+            "say": "才认识第一天就主动提出看画的人，倒还挺少见的。",
+            "vision": "",
+            "voice": ""
+        },
+        {
+            "character": "",
+            "say": "不过她看起来并没有什么恶意，直接拒绝也怪不好意思的。",
+            "vision": "",
+            "voice": ""
+        },
+        {
+            "character": "林澄",
+            "say": "行啊，明天我挑几张带过来给你看看。",
+            "vision": "",
+            "voice": ""
+        },
+        {
+            "character": "",
+            "say": "夜色渐浓，我回到家里，拧开了书桌前的台灯。",
+            "vision": "011.png",
+            "voice": ""
+        },
+        {
+            "character": "",
+            "say": "桌面正中央摆着为新学期准备好的空白速写本。",
+            "vision": "",
+            "voice": ""
+        },
+        {
+            "character": "林澄",
+            "say": "趁着还有灵感，今晚随便画点什么记录一下吧。",
+            "vision": "",
+            "voice": ""
+        },
+        {
+            "character": "choose",
+            "say": "今晚想在速写本上画下什么呢？",
+            "vision": "012.png",
+            "voice": ""
+        },
+        {
+            "character": "林澄",
+            "say": "新同桌知微的神情，总让人有点在意。",
+            "vision": "014.png",
+            "voice": ""
+        },
+        {
+            "character": "jump",
+            "say": "48",
+            "vision": "",
+            "voice": ""
+        },
+        {
+            "character": "林澄",
+            "say": "小葵今早匆匆离开时的背影，还是让人放不下。",
+            "vision": "013.png",
+            "voice": ""
+        },
+        {
+            "character": "jump",
+            "say": "48",
+            "vision": "",
+            "voice": ""
+        },
+        {
+            "character": "",
+            "say": "笔尖渐渐慢了下来，困意袭来，今天就先休息吧。",
+            "vision": "",
+            "voice": ""
+        },
+        {
+            "character": "vid",
+            "say": "",
+            "vision": "0001.mp4",
+            "voice": ""
+        }
+    ],
+    "choices": [
+        {
+            "question": "今晚想在速写本上画下什么呢？",
+            "A": "窗边安静的身影",
+            "indexA": 44,
+            "B": "清晨院口的背影",
+            "indexB": 46
+        }
+    ]
+}

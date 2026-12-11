@@ -7,8 +7,5 @@
 </template>
 
 <script setup>
-import Login from './components/Login.vue';
-import galgamer from './components/galgamer.vue';
-
-  //
-</script>./components/Login.vue
+import galgamer from './components/galgamer.vue'
+</script>
